@@ -1,11 +1,11 @@
 # 代理规则 | RULE-SET
 # 匹配顺序：reject -> media -> proxy -> direct
 # 分类：云服务、AI、社交、开发、游戏、新闻、购物、金融、工具、网站、IP
-# 来源：https://github.com/Loyalsoldier/surge-rules @ cff0e3c741cf8a50407a213984fffedd6ff24db8（ruleset/proxy、gfw、telegramcidr）
+# 来源：https://github.com/Loyalsoldier/surge-rules @ 46b588e200984f7cf1071061d676ba7e59dbbe70（ruleset/proxy、gfw、telegramcidr）
 # 来源：https://github.com/blackmatrix7/ios_rule_script @ 0b6897dc17e0c513d25449c935a9694818e32f0c（Surge/OpenAI、Global）
-# 来源：https://github.com/MetaCubeX/meta-rules-dat @ c553b50afc57bf5f5acac6d4ac5005bd01d8f506（category-ai-!cn.list）
+# 来源：https://github.com/MetaCubeX/meta-rules-dat @ 8600f4938937951c63ab77764e067cc0254ba858（category-ai-!cn.list）
 # 来源：https://ruleset.skk.moe/List/non_ip/global.conf（AGPL-3.0）
-# 来源：https://github.com/ACL4SSR/ACL4SSR @ c3df0d4673d8adf41aa911174332814b9dc73464（Clash/ProxyGFWlist.list，CC-BY-SA-4.0）
+# 来源：https://github.com/ACL4SSR/ACL4SSR @ ecd741b702ad91225cd83303f6854cc1a43dc696（Clash/ProxyGFWlist.list，CC-BY-SA-4.0）
 
 # ===== 云服务 =====
 DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -69,6 +69,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,civitai.com
@@ -426,8 +427,8 @@ DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
 DOMAIN,nbbb1bb7.pmhcjk.com
 DOMAIN,netflix.com
-DOMAIN,ntp-c.colorado.edu
 DOMAIN,ntp.time.nl
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN,ntp1.ntp-servers.net
 DOMAIN,ntp1.time.nl
@@ -465,14 +466,16 @@ DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
 DOMAIN,spotify.com
+DOMAIN,stdtime.gov.hk
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,tesla-cdn.thron.com
+DOMAIN,time.chu.nrc.ca
+DOMAIN,time.hko.hk
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,translomatic.foxfortmobile.com
 DOMAIN,ubisoft.siteintercept.qualtrics.com
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,widgets.stripst.com
 DOMAIN,wrds-www.wharton.upenn.edu
@@ -18990,7 +18993,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -25061,7 +25063,6 @@ DOMAIN-SUFFIX,tiltbrush.com
 DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru

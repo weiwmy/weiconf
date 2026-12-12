@@ -1,9 +1,9 @@
 # 拦截规则 | RULE-SET
 # 匹配顺序：reject -> media -> proxy -> direct
 # 分类：广告网络、应用广告、统计追踪
-# 来源：https://github.com/ACL4SSR/ACL4SSR @ c3df0d4673d8adf41aa911174332814b9dc73464（Clash/BanAD.list、BanProgramAD.list，CC-BY-SA-4.0）
+# 来源：https://github.com/ACL4SSR/ACL4SSR @ ecd741b702ad91225cd83303f6854cc1a43dc696（Clash/BanAD.list、BanProgramAD.list，CC-BY-SA-4.0）
 # 来源：https://github.com/blackmatrix7/ios_rule_script @ 0b6897dc17e0c513d25449c935a9694818e32f0c
-# 来源：https://ruleset.skk.moe/List/domainset/reject.conf（基础拦截，2026-12-05 UTC，AGPL-3.0）
+# 来源：https://ruleset.skk.moe/List/domainset/reject.conf（基础拦截，2026-12-11 UTC，AGPL-3.0）
 
 # ===== 广告网络 =====
 DOMAIN,ad.95306.cn
