@@ -50,7 +50,8 @@ function formatResponse(response) {
   const title = hasASN ? `${placeTitle} · ${asn}` : placeTitle;
   // Keep long IPv6 addresses intact in ip and description.
   const displayIP = ip.length <= 18 ? ip : `${ip.slice(0, 8)}…${ip.slice(-6)}`;
-  const subtitle = [isp || org, displayIP].filter(Boolean).join(" · ");
+  const shortName = (isp || org).split(/\s+/)[0];
+  const subtitle = [shortName, displayIP].filter(Boolean).join(" · ");
 
   const details = [
     `服务商: ${provider}`,
