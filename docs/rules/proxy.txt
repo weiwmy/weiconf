@@ -1,11 +1,11 @@
 # 代理规则 | RULE-SET
 # 匹配顺序：reject -> media -> proxy -> direct
 # 分类：云服务、AI、社交、开发、游戏、新闻、购物、金融、工具、网站、IP
-# 来源：https://github.com/Loyalsoldier/surge-rules @ 46b588e200984f7cf1071061d676ba7e59dbbe70（ruleset/proxy、gfw、telegramcidr）
+# 来源：https://github.com/Loyalsoldier/surge-rules @ 1a3557f4f13799c7163dea7f60439654262b2b04（ruleset/proxy、gfw、telegramcidr）
 # 来源：https://github.com/blackmatrix7/ios_rule_script @ 0b6897dc17e0c513d25449c935a9694818e32f0c（Surge/OpenAI、Global）
-# 来源：https://github.com/MetaCubeX/meta-rules-dat @ 8600f4938937951c63ab77764e067cc0254ba858（category-ai-!cn.list）
+# 来源：https://github.com/MetaCubeX/meta-rules-dat @ 661ebff55677c4bb771bd7fa71ebd225c1e7e711（category-ai-!cn.list）
 # 来源：https://ruleset.skk.moe/List/non_ip/global.conf（AGPL-3.0）
-# 来源：https://github.com/ACL4SSR/ACL4SSR @ ecd741b702ad91225cd83303f6854cc1a43dc696（Clash/ProxyGFWlist.list，CC-BY-SA-4.0）
+# 来源：https://github.com/ACL4SSR/ACL4SSR @ 5ff7653a9d5e55a5fce775387d4b647812b69e2d（Clash/ProxyGFWlist.list，CC-BY-SA-4.0）
 
 # ===== 云服务 =====
 DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -69,6 +69,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,blackforestlabs.ai
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chatgpt.com
@@ -93,7 +94,11 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,ideogram.ai
 DOMAIN-SUFFIX,janitorai.com
 DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,luma.ai
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,minimax.io
@@ -103,12 +108,14 @@ DOMAIN-SUFFIX,novelai.net
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,phind.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replika.com
 DOMAIN-SUFFIX,runway.com
@@ -117,7 +124,10 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,you.com
@@ -219,6 +229,7 @@ DOMAIN-SUFFIX,react.dev
 DOMAIN-SUFFIX,ruby-lang.org
 DOMAIN-SUFFIX,rubygems.org
 DOMAIN-SUFFIX,rust-lang.org
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,sonarqube.org
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,sr.ht
@@ -226,13 +237,36 @@ DOMAIN-SUFFIX,sstatic.net
 DOMAIN-SUFFIX,stackexchange.com
 DOMAIN-SUFFIX,stackoverflow.com
 DOMAIN-SUFFIX,svelte.dev
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,v0.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vuejs.org
 DOMAIN-SUFFIX,yarnpkg.com
 
 # ===== 游戏 =====
 DOMAIN,steamcommunity.com
+DOMAIN-SUFFIX,arcane.com
+DOMAIN-SUFFIX,bandletale.com
+DOMAIN-SUFFIX,competetft.com
+DOMAIN-SUFFIX,emea-competitiveops.com
+DOMAIN-SUFFIX,hextechmayhem.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
+DOMAIN-SUFFIX,rgmerch.io
+DOMAIN-SUFFIX,riot-store.co.kr
+DOMAIN-SUFFIX,riotcdn.com
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
+DOMAIN-SUFFIX,riotgames.io
+DOMAIN-SUFFIX,riotsports.com
+DOMAIN-SUFFIX,songofnunu.com
+DOMAIN-SUFFIX,teamfighttactics.com
+DOMAIN-SUFFIX,tellstones.com
+DOMAIN-SUFFIX,themageseeker.com
+DOMAIN-SUFFIX,valorantesports.com
+DOMAIN-SUFFIX,wildriftesports.com
 IP-CIDR,146.66.152.0/24,no-resolve
 IP-CIDR,146.66.155.0/24,no-resolve
 IP-CIDR,155.133.224.0/19,no-resolve
@@ -14476,6 +14510,7 @@ DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsaol.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
@@ -17443,6 +17478,7 @@ DOMAIN-SUFFIX,mobilepornmovies.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,mobilevrxxx.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,mobimon.com.tw
 DOMAIN-SUFFIX,mobmyanmar.com
 DOMAIN-SUFFIX,moby.to

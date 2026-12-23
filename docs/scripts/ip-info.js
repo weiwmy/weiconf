@@ -13,6 +13,11 @@ function countryFlag(value) {
   return String.fromCodePoint(offset + code.charCodeAt(0), offset + code.charCodeAt(1));
 }
 
+// Approximate single-line width, counting CJK characters as two columns.
+function displayWidth(value) {
+  return Array.from(value).reduce((width, ch) => width + (ch.charCodeAt(0) > 127 ? 2 : 1), 0);
+}
+
 function formatResponse(response) {
   if (!response || Number(response.statusCode) !== 200) return null;
 
@@ -30,7 +35,11 @@ function formatResponse(response) {
   const region = cleanText(data.regionName);
   const city = cleanText(data.city);
   const location = [...new Set([country, region, city].filter(Boolean))].join(" ");
-  const title = [countryFlag(data.countryCode), city || region || country || "未知城市"]
+  const places = [city, region, country].filter(Boolean);
+  const place = places.find(name => displayWidth(name) <= 14)
+    || cleanText(data.countryCode).slice(0, 2)
+    || (places.length ? Array.from(places[0]).slice(0, 6).join("") + "…" : "未知城市");
+  const placeTitle = [countryFlag(data.countryCode), place]
     .filter(Boolean).join(" ");
 
   const isp = cleanText(data.isp);
@@ -38,9 +47,10 @@ function formatResponse(response) {
   const provider = isp || org || "未知ISP";
   const asn = cleanText(data.as).split(/\s+/)[0];
   const hasASN = /^AS\d+$/i.test(asn);
-  const shortName = provider.split(/\s+/)[0];
-  const subtitle = [shortName, ip].join(" · ");
-  const withASN = `${subtitle} · ${asn}`;
+  const title = hasASN ? `${placeTitle} · ${asn}` : placeTitle;
+  // Keep long IPv6 addresses intact in ip and description.
+  const displayIP = ip.length <= 18 ? ip : `${ip.slice(0, 8)}…${ip.slice(-6)}`;
+  const subtitle = [isp || org, displayIP].filter(Boolean).join(" · ");
 
   const details = [
     `服务商: ${provider}`,
@@ -56,7 +66,7 @@ function formatResponse(response) {
 
   return {
     title,
-    subtitle: hasASN && withASN.length <= 36 ? withASN : subtitle,
+    subtitle,
     ip,
     description: details.join("\n")
   };

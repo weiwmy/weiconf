@@ -101,6 +101,8 @@ USER-AGENT,com.apple.tv*
 
 # ===== Bahamut =====
 DOMAIN,bahamut.akamaized.net
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,viblast.com
@@ -139,6 +141,7 @@ DOMAIN-KEYWORD,bbcfmt
 USER-AGENT,bbciplayer*
 
 # ===== Bilibili =====
+DOMAIN,apm-misaka.biliapi.net
 DOMAIN-SUFFIX,biliintl.com
 
 # ===== Bilibili Hong Kong, Macau and Taiwan =====
@@ -524,6 +527,8 @@ PROCESS-NAME,com.iqiyi.i18n
 PROCESS-NAME,com.iqiyi.i18n.tv
 
 # ===== iQIYI International =====
+DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
+DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
 IP-CIDR,104.109.129.153/32,no-resolve
 IP-CIDR,203.74.95.153/32,no-resolve
 IP-CIDR,210.201.32.11/32,no-resolve
@@ -2096,6 +2101,7 @@ USER-AGENT,com.google.ios.youtube*
 USER-AGENT,youtube*
 
 # ===== 其他媒体 =====
+DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
 DOMAIN,api.okzy.tv
 DOMAIN,app-analytics-services.com
 DOMAIN,dca-lm-livedazn.secure.footprint.net
@@ -2114,6 +2120,7 @@ DOMAIN-SUFFIX,c4assets.com
 DOMAIN-SUFFIX,cbsradio.com
 DOMAIN-SUFFIX,cbsstore.com
 DOMAIN-SUFFIX,cbstelevisioncity.com
+DOMAIN-SUFFIX,channel4.com
 DOMAIN-SUFFIX,channel5.com
 DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
@@ -2135,6 +2142,7 @@ DOMAIN-SUFFIX,imkan.tv
 DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,italkbb.com
 DOMAIN-SUFFIX,italkbbtv.com
+DOMAIN-SUFFIX,itv.com
 DOMAIN-SUFFIX,itvstatic.com
 DOMAIN-SUFFIX,kmplayer.com
 DOMAIN-SUFFIX,kobuz.fr
@@ -2175,6 +2183,7 @@ DOMAIN-SUFFIX,qobuz.us
 DOMAIN-SUFFIX,quobuz.com
 DOMAIN-SUFFIX,quobuz.fr
 DOMAIN-SUFFIX,sgpstatp.com
+DOMAIN-SUFFIX,sho.com
 DOMAIN-SUFFIX,skygo.co.nz
 DOMAIN-SUFFIX,skyking.com.tw
 DOMAIN-SUFFIX,smartmediarep.com

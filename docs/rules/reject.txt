@@ -1,9 +1,9 @@
 # 拦截规则 | RULE-SET
 # 匹配顺序：reject -> media -> proxy -> direct
 # 分类：广告网络、应用广告、统计追踪
-# 来源：https://github.com/ACL4SSR/ACL4SSR @ ecd741b702ad91225cd83303f6854cc1a43dc696（Clash/BanAD.list、BanProgramAD.list，CC-BY-SA-4.0）
+# 来源：https://github.com/ACL4SSR/ACL4SSR @ 5ff7653a9d5e55a5fce775387d4b647812b69e2d（Clash/BanAD.list、BanProgramAD.list，CC-BY-SA-4.0）
 # 来源：https://github.com/blackmatrix7/ios_rule_script @ 0b6897dc17e0c513d25449c935a9694818e32f0c
-# 来源：https://ruleset.skk.moe/List/domainset/reject.conf（基础拦截，2026-12-11 UTC，AGPL-3.0）
+# 来源：https://ruleset.skk.moe/List/domainset/reject.conf（基础拦截，2026-12-23 UTC，AGPL-3.0）
 
 # ===== 广告网络 =====
 DOMAIN,ad.95306.cn
@@ -90,6 +90,7 @@ DOMAIN-SUFFIX,adquan.com
 DOMAIN-SUFFIX,adreal.cn
 DOMAIN-SUFFIX,adriver.ru
 DOMAIN-SUFFIX,adroll.com
+DOMAIN-SUFFIX,ads-pixiv.net
 DOMAIN-SUFFIX,ads8.com
 DOMAIN-SUFFIX,adsage.com
 DOMAIN-SUFFIX,adsame.com
@@ -125,6 +126,7 @@ DOMAIN-SUFFIX,allyes.cn
 DOMAIN-SUFFIX,allyes.com
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amobee.com
+DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,appads.com
 DOMAIN-SUFFIX,appier.net
 DOMAIN-SUFFIX,applift.com
@@ -145,6 +147,7 @@ DOMAIN-SUFFIX,bidtheatre.com
 DOMAIN-SUFFIX,bidvertiser.com
 DOMAIN-SUFFIX,blismedia.com
 DOMAIN-SUFFIX,bloggerads.net
+DOMAIN-SUFFIX,bluekai.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,buysellads.com
 DOMAIN-SUFFIX,bytedns.net
@@ -195,6 +198,7 @@ DOMAIN-SUFFIX,fastclick.com
 DOMAIN-SUFFIX,fastclick.net
 DOMAIN-SUFFIX,flashtalking.com
 DOMAIN-SUFFIX,flurry.com
+DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,fyber.com
 DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,getui.com
@@ -232,6 +236,7 @@ DOMAIN-SUFFIX,jusha.com
 DOMAIN-SUFFIX,kejet.com
 DOMAIN-SUFFIX,kejet.net
 DOMAIN-SUFFIX,kochava.com
+DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,leadbolt.com
 DOMAIN-SUFFIX,leadbolt.net
 DOMAIN-SUFFIX,leadboltads.net
@@ -310,6 +315,8 @@ DOMAIN-SUFFIX,reachmax.cn
 DOMAIN-SUFFIX,revdepo.com
 DOMAIN-SUFFIX,rtbasia.com
 DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,scupio.com
 DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,sitescout.com
@@ -318,6 +325,7 @@ DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,smartadserver.com
 DOMAIN-SUFFIX,smartmad.com
 DOMAIN-SUFFIX,smartnews-ads.com
+DOMAIN-SUFFIX,snapads.com
 DOMAIN-SUFFIX,sponsorpay.com
 DOMAIN-SUFFIX,startapp.com
 DOMAIN-SUFFIX,startappexchange.com
@@ -339,6 +347,7 @@ DOMAIN-SUFFIX,trafficjunky.com
 DOMAIN-SUFFIX,trafficjunky.net
 DOMAIN-SUFFIX,trafficmp.com
 DOMAIN-SUFFIX,tribalfusion.com
+DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,tuia.cn
 DOMAIN-SUFFIX,turn.com
 DOMAIN-SUFFIX,uberads.com
@@ -362,6 +371,7 @@ DOMAIN-SUFFIX,winads.cn
 DOMAIN-SUFFIX,wqmobile.com
 DOMAIN-SUFFIX,wwads.cn
 DOMAIN-SUFFIX,xibao100.com
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yigao.com
 DOMAIN-SUFFIX,ylunion.com
 DOMAIN-SUFFIX,yongyuelm.com
@@ -453,6 +463,7 @@ DOMAIN-SUFFIX,unityads.unity3d.com
 
 # ===== 统计追踪 =====
 DOMAIN-SUFFIX,amplitude.com
+DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,demdex.net
@@ -468,3 +479,6 @@ DOMAIN-SUFFIX,segment.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,statcounter.com
+DOMAIN-SUFFIX,trace-flow.ru
+DOMAIN-SUFFIX,vk-analytics.ru
+DOMAIN-SUFFIX,yandexmetrica.com
